@@ -4,9 +4,9 @@ import {
   FaShoppingBag,
   FaFilm,
   FaRobot,
+  FaChrome,
   FaGithub,
-  FaExternalLinkAlt,
-  FaCode
+  FaExternalLinkAlt
 } from "react-icons/fa";
 
 function Projects() {
@@ -77,6 +77,29 @@ function Projects() {
       ],
 
       github: "https://github.com/Yuvadharshan821/AI-ATS-Checker",
+
+      live: null
+    },
+
+    {
+      title: "Smart Tab Manager",
+
+      description:
+        "A lightweight Chrome extension that helps users search, organize, close, save and restore browser tabs through named sessions with a modern dark-themed interface.",
+
+      icon: <FaChrome />,
+
+      color: "#a855f7",
+
+      technologies: [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Chrome APIs",
+        "Manifest V3"
+      ],
+
+      github: "https://github.com/Yuvadharshan821/smart-tab-manager",
 
       live: null
     }
