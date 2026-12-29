@@ -102,7 +102,7 @@ function Projects() {
       github: "https://github.com/Yuvadharshan821/smart-tab-manager",
 
       live: null
-    }
+    },
     {
   title: "Smart Tab Manager",
 
