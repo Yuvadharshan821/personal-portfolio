@@ -67,7 +67,7 @@ function About() {
           <div className="about-card">
             <FaLaptopCode />
             <h3>Projects</h3>
-            <p>3 Completed Projects</p>
+            <p>5 Completed Projects</p>
           </div>
 
           <div className="about-card">
