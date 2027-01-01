@@ -6,7 +6,8 @@ import {
   FaRobot,
   FaChrome,
   FaGithub,
-  FaExternalLinkAlt
+  FaExternalLinkAlt,
+  FaStopwatch
 } from "react-icons/fa";
 
 function Projects() {
@@ -80,28 +81,52 @@ function Projects() {
 
       live: null
     },
+
     {
-  title: "Smart Tab Manager",
+      title: "Smart Tab Manager",
 
-  description:
-    "A lightweight Chrome extension that helps users search, organize, close, save, and restore browser tabs through named sessions with a modern dark-themed interface.",
+      description:
+        "A lightweight Chrome extension that helps users search, organize, close, save and restore browser tabs through named sessions with a modern dark-themed interface.",
 
-  icon: <FaChrome />,
+      icon: <FaChrome />,
 
-  color: "#a855f7",
+      color: "#a855f7",
 
-  technologies: [
-    "HTML",
-    "CSS",
-    "JavaScript",
-    "Chrome APIs",
-    "Manifest V3"
-  ],
+      technologies: [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Chrome APIs",
+        "Manifest V3"
+      ],
 
-  github: "https://github.com/Yuvadharshan821/smart-tab-manager",
+      github: "https://github.com/Yuvadharshan821/smart-tab-manager",
 
-  live: null
-}
+      live: null
+    },
+
+    {
+      title: "FocusFlow",
+
+      description:
+        "A productivity-focused Chrome extension featuring Pomodoro timers, custom website blocking, task management, notes export to TXT and PDF, and productivity statistics.",
+
+      icon: <FaStopwatch />,
+
+      color: "#06b6d4",
+
+      technologies: [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Chrome APIs",
+        "Manifest V3"
+      ],
+
+      github: "https://github.com/Yuvadharshan821/FocusFlow-Chrome-Extension",
+
+      live: null
+    }
   ];
 
   return (
